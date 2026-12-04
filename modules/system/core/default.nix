@@ -12,6 +12,7 @@
 			bootloader
 			nix
 			user
+			fonts
 		];
 	in {
 		imports = modules;

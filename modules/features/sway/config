@@ -2,6 +2,7 @@ include /etc/sway/config.d/*
 
 exec_always {
 	killall .waybar-wrapped
+	sleep 1
 	waybar & 
 }
 

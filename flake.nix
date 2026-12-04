@@ -8,6 +8,9 @@
 
 		rofitabs.url = "github:ccoverstreet/rofitabs";
 		rofitabs.inputs.nixpkgs.follows = "nixpkgs";
+
+		#tmuxselector.url = "github:ccoverstreet/tmuxselector";
+		#tmuxselector.inputs.nixpkgs.follows = "nixpkgs";
 	};
 
 	outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; }

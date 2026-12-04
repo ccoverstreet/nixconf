@@ -17,6 +17,7 @@
 					foot
 					killall
 					waybar
+					brightnessctl
 				];
 			};
 
