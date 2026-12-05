@@ -13,6 +13,7 @@
 			nix
 			user
 			fonts
+			tmuxselector
 		];
 	in {
 		imports = modules;

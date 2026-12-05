@@ -12,6 +12,7 @@
 			fish
 			tmux
 			nvim
+			foot
 
 			sway
 			waybar
