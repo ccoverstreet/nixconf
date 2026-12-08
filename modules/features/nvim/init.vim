@@ -39,11 +39,17 @@ Plug 'jpalardy/vim-slime'
 Plug 'hanschen/vim-ipython-cell', { 'for': 'python' }
 Plug 'slint-ui/vim-slint'
 Plug 'leafoftree/vim-svelte-plugin'
+Plug 'junegunn/fzf'
+Plug 'junegunn/fzf.vim'
 call plug#end()
 
 let g:vim_svelte_plugin_load_full_syntax = 1
 
 let g:indent_blankline_char = '|'
+
+
+:noremap <C-f> :Files<cr>
+:noremap <C-b> :Buffers<cr>
 
 
 "set termguicolors
@@ -58,9 +64,11 @@ hi LineNr ctermbg=NONE guibg=NONE
 
 set fillchars=|
 " hi VertSplit ctermfg=15 ctermbg=15 guifg=15 guibg=15
-
 " Turn of autopairs enable shortcut
 let g:AutoPairsShortcutToggle = ''
+
+
+
 
 " Note taking (Mkd) related code
 "autocmd BufWritePost *.md call MkdWritePost()
