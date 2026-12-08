@@ -16,9 +16,10 @@
 
 			sway
 			waybar
+			rofitabs
 
 			firefox
-			rofitabs
+			onlyoffice
 		];
 
 	};

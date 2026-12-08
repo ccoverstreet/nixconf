@@ -17,6 +17,9 @@
 		];
 	in {
 		imports = modules;
+
+		system.stateVersion = "26.11";
+
 		environment.systemPackages = with pkgs; [
 			neovim
 			tmux
