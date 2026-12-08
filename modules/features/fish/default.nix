@@ -21,6 +21,13 @@
 				nixfish = {
 					body = ''nix develop $argv -c fish'';
 				};
+				vimopen = {
+					body = ''function vimopen --description 'Opens all files of certain name fragment'
+						set targetdir $argv[1]
+						set frag $argv[2]
+    					vim $(find $targetdir -name "$frag")
+					end'';
+				};
 			};
 		};
 	};
@@ -31,9 +38,9 @@
 		...
 	}: {
 		packages = {
-			runtimePackages = {
-				lazygit = self'.packages.lazygit;
-			};
+			#runtimePackages = {
+			#	lazygit = self'.packages.lazygit;
+			#};
 		};
 	};
 }

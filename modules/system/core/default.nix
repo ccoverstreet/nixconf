@@ -22,6 +22,7 @@
 			tmux
 			git
 			wdisplays
+			uv
 		];
 	};
 }
