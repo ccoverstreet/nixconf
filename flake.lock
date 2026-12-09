@@ -115,6 +115,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1796090349,
+        "narHash": "sha256-5srci57zsJ5GoJXaLjCpxTUI/D8FJTt+uDCcC4gMcC0=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "rofitabs": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -142,7 +158,8 @@
         "import-tree": "import-tree",
         "nixpkgs": "nixpkgs",
         "rofitabs": "rofitabs",
-        "tmuxselector": "tmuxselector"
+        "tmuxselector": "tmuxselector",
+        "wrappers": "wrappers"
       }
     },
     "systems": {
@@ -178,6 +195,24 @@
       "original": {
         "owner": "ccoverstreet",
         "repo": "tmuxselector",
+        "type": "github"
+      }
+    },
+    "wrappers": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1796728926,
+        "narHash": "sha256-0prVQM1fEStnxrBCAERG3LbcqnL9bqAspq660bJvx48=",
+        "owner": "BirdeeHub",
+        "repo": "nix-wrapper-modules",
+        "rev": "04fdf55b4aaadff729e506ad4ead2809afb6ab96",
+        "type": "github"
+      },
+      "original": {
+        "owner": "BirdeeHub",
+        "repo": "nix-wrapper-modules",
         "type": "github"
       }
     }

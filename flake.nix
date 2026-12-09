@@ -5,6 +5,7 @@
 		nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 		flake-parts.url = "github:hercules-ci/flake-parts";
 		import-tree.url = "github:denful/import-tree";
+	    wrappers.url = "github:BirdeeHub/nix-wrapper-modules";
 
 		rofitabs.url = "github:ccoverstreet/rofitabs";
 		rofitabs.inputs.nixpkgs.follows = "nixpkgs";
