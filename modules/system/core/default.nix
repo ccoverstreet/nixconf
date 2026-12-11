@@ -29,6 +29,7 @@
 			wdisplays
 			uv
 			fzf
+			btop
 		];
 	};
 }
