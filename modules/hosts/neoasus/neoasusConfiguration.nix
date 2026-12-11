@@ -28,6 +28,7 @@
 			ports = [ 41269 ];
 			settings = {
 				PermitRootLogin = "no";
+				X11Forwarding = true;
 			};
 		};
 	};
