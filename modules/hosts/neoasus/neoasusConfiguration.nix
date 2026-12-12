@@ -3,7 +3,13 @@
 		networking = {
 			hostName = "neoasus";
 		};
+
 		imports = [./_hardware-configuration.nix];
+
+
+		networking.firewall = {
+			allowedTCPPorts = [ 8080 ];
+		};
 
 		environment.systemPackages = [
 			pkgs.wine
