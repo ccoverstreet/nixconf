@@ -1,16 +1,19 @@
 {
-	self,
-	inputs,
-	...
-}: {
-	flake.nixosModules.tmux = {
-		pkgs,
-		lib,
-		...
-	}: {
-		programs.tmux = {
-			enable = true;
-			extraConfig = builtins.readFile ./tmux.conf;
-		};
-	};
+  self,
+  inputs,
+  ...
+}:
+{
+  flake.nixosModules.tmux =
+    {
+      pkgs,
+      lib,
+      ...
+    }:
+    {
+      programs.tmux = {
+        enable = true;
+        extraConfig = builtins.readFile ./tmux.conf;
+      };
+    };
 }

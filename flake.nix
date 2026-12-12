@@ -1,19 +1,18 @@
 {
-	description = "Nix flake config for server";
+  description = "Nix flake config for server";
 
-	inputs = {
-		nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-		flake-parts.url = "github:hercules-ci/flake-parts";
-		import-tree.url = "github:denful/import-tree";
-	    wrappers.url = "github:BirdeeHub/nix-wrapper-modules";
+  inputs = {
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    flake-parts.url = "github:hercules-ci/flake-parts";
+    import-tree.url = "github:denful/import-tree";
+    wrappers.url = "github:BirdeeHub/nix-wrapper-modules";
 
-		rofitabs.url = "github:ccoverstreet/rofitabs";
-		rofitabs.inputs.nixpkgs.follows = "nixpkgs";
+    rofitabs.url = "github:ccoverstreet/rofitabs";
+    rofitabs.inputs.nixpkgs.follows = "nixpkgs";
 
-		tmuxselector.url = "github:ccoverstreet/tmuxselector";
-		tmuxselector.inputs.nixpkgs.follows = "nixpkgs";
-	};
+    tmuxselector.url = "github:ccoverstreet/tmuxselector";
+    tmuxselector.inputs.nixpkgs.follows = "nixpkgs";
+  };
 
-	outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; }
-		(inputs.import-tree ./modules);
+  outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);
 }

@@ -1,26 +1,27 @@
 {
-	self,
-	inputs,
-	...
-}: {
-	flake.nixosConfigurations.neoasus = inputs.nixpkgs.lib.nixosSystem {
-		system = "x86_64-linux";
-		modules = with self.nixosModules; [
-			neoasusConfiguration
-			core
-			git
-			fish
-			tmux
-			nvim
-			foot
+  self,
+  inputs,
+  ...
+}:
+{
+  flake.nixosConfigurations.neoasus = inputs.nixpkgs.lib.nixosSystem {
+    system = "x86_64-linux";
+    modules = with self.nixosModules; [
+      neoasusConfiguration
+      core
+      git
+      fish
+      tmux
+      nvim
+      foot
 
-			sway
-			waybar
-			rofitabs
+      sway
+      waybar
+      rofitabs
 
-			firefox
-			onlyoffice
-		];
+      firefox
+      onlyoffice
+    ];
 
-	};
+  };
 }

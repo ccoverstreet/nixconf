@@ -1,5 +1,5 @@
-:command Dg1 diffget 1
-:command Dg2 diffget 2
+":command Dg2 diffget 1
+":command Dg2 diffget 2
 
 :set relativenumber
 
@@ -146,9 +146,11 @@ let g:go_highlight_structs = 1
 let g:go_highlight_types = 1
 
 
+
 :set noet ci pi sts=0 sw=4 ts=4
 filetype plugin on
 autocmd FileType c,cpp,java setlocal noet ci pi sts=0 sw=4 ts=4
+autocmd FileType nix setlocal tabstop=2 softtabstop=2 shiftwidth=2 expandtab
 "autocmd BufRead,BufNewFile *.py setlocal et ts=4 sw=4
 autocmd BufRead,BufNewFile *.md setfiletype pandoc
 

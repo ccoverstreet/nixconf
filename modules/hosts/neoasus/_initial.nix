@@ -48,8 +48,11 @@
   users.users."jarmuz" = {
     isNormalUser = true;
     description = "jarmuz";
-    extraGroups = [ "networkmanager" "wheel" ];
-    packages = with pkgs; [];
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+    ];
+    packages = with pkgs; [ ];
   };
 
   # Allow unfree packages
