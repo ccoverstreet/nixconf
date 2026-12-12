@@ -6,6 +6,11 @@ exec_always {
 	waybar & 
 }
 
+exec_always {
+	mako --config /etc/mako/config
+	echo "fart" > "fart.txt"
+}
+
 set $mod mod4
 
 set $up k
@@ -192,7 +197,7 @@ bindsym XF86MonBrightnessUp exec brightnessctl set +5%
 bindsym XF86MonBrightnessDown exec brightnessctl set 5%-
 
 #bindsym --release Print exec "~/coding/utilities/sway-screenshot/sway-screenshot -o ~/Pictures/Screenshots -m region"
-bindsym --release Print exec "~/jbin/sway-screenshot -o ~/Pictures/Screenshots -m region"
+#bindsym --release Print exec "~/jbin/sway-screenshot -o ~/Pictures/Screenshots -m region"
 
 # Include configs from 3 locations:
 #  - /usr/share/sway/config.d
