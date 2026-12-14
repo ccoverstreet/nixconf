@@ -200,8 +200,8 @@ bindsym XF86MonBrightnessUp exec brightnessctl set +5%
 bindsym XF86MonBrightnessDown exec brightnessctl set 5%-
 
 exec swayidle -w \
-		timeout 2000 'swaylock -f -c 0c3b38' \
-        timeout 2050 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
+		timeout 1000 'swaylock -f -c 0c3b38' \
+        timeout 1050 'swaymsg "output * power off"' resume 'swaymsg "output * power on"' \
 
 #bindsym --release Print exec "~/coding/utilities/sway-screenshot/sway-screenshot -o ~/Pictures/Screenshots -m region"
 #bindsym --release Print exec "~/jbin/sway-screenshot -o ~/Pictures/Screenshots -m region"
