@@ -17,6 +17,7 @@
         user
         fonts
         tmuxselector
+        nix-ld
       ];
     in
     {
@@ -26,6 +27,9 @@
 
       hardware.graphics.enable = true;
 
+      services.udisks2.enable = true;
+      security.polkit.enable = true;
+
       environment.systemPackages = with pkgs; [
         neovim
         tmux
@@ -34,6 +38,7 @@
         uv
         fzf
         btop
+        tree
       ];
     };
 }

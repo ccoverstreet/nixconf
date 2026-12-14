@@ -38,6 +38,9 @@
                   					vim $(find $targetdir -name "$frag")
               					end'';
           };
+          treecolor = {
+            body = "command tree -C $argv";
+          };
         };
       };
     };

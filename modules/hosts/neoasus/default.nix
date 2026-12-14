@@ -8,6 +8,7 @@
     system = "x86_64-linux";
     modules = with self.nixosModules; [
       neoasusConfiguration
+
       core
       git
       fish
@@ -21,7 +22,7 @@
 
       firefox
       onlyoffice
+      media
     ];
-
   };
 }
