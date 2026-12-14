@@ -8,9 +8,25 @@
     {
       pkgs,
       self',
+      inputs',
       ...
     }:
-    { config, ... }: {
+    { config, ... }: 
+    let 
+      kanshicfg = pkgs.writeText "config" ''
+include ~/.config/kanshi/config.d/*
+
+profile default {
+  output "*" position 0,0
+}
+      '';
+      kanshicommitcfg = pkgs.writeText "default" ''
+profile default1 {
+  output "*" position 0,0
+}
+        '';
+    in
+    {
       config = {
         programs.sway = {
           enable = true;
@@ -26,6 +42,8 @@
             libnotify
             mako
             kdePackages.dolphin
+            kanshi
+            inputs'.kanshicommit.packages.default
           ];
         };
 
@@ -37,7 +55,16 @@
 
           [mode=do-not-disturb]
           invisible=1
-          				'';
+        '';
+
+        systemd.user.tmpfiles.rules = [
+          "d %h/.config/kanshi 0755 - - -"
+          "d %h/.config/kanshi/config.d 0755 - - -"
+          "C+ %h/.config/kanshi/config 0644 - - - ${kanshicfg}"
+          "C+ %h/.config/kanshi/config.d/default.conf 0644 - - - ${kanshicommitcfg}"
+        ];
+
+        #environment.etc.kanshi
 
         services.xserver.enable = true;
         security.polkit.enable = true;
@@ -49,5 +76,5 @@
       };
 
     }
-  );
-}
+    );
+  }
