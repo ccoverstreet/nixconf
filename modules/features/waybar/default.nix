@@ -15,6 +15,8 @@
         programs.waybar = {
           enable = true;
         };
+
+        environment.etc."xdg/waybar/config.jsonc".source = ./config.jsonc;
       };
     }
   );
