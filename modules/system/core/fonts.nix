@@ -12,6 +12,7 @@
     {
       config = {
         fonts.packages = [
+          pkgs.font-awesome
           pkgs.nerd-fonts.noto
         ];
       };
