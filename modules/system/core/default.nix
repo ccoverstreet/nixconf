@@ -29,6 +29,7 @@
 
       services.udisks2.enable = true;
       security.polkit.enable = true;
+      services.power-profiles-daemon.enable = true;
 
       environment.systemPackages = with pkgs; [
         neovim
