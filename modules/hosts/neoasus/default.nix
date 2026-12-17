@@ -23,6 +23,7 @@
       firefox
       onlyoffice
       media
+      copyparty
     ];
   };
 }

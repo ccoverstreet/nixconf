@@ -11,7 +11,6 @@
       ...
     }: {
       environment.systemPackages = with pkgs; [
-        kdePackages.dragon
         kdePackages.gwenview
         mpv
       ];
