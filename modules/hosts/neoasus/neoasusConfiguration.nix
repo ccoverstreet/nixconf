@@ -7,7 +7,7 @@
     imports = [ ./_hardware-configuration.nix ];
 
     networking.firewall = {
-      allowedTCPPorts = [ 80 443 3921 3922 3923 8080 ];
+      allowedTCPPorts = [ 8080 ];
     };
 
     environment.systemPackages = [
