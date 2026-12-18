@@ -32,6 +32,9 @@
       services.power-profiles-daemon.enable = true;
 
       environment.systemPackages = with pkgs; [
+        gcc
+        pkg-config
+        dbus
         neovim
         tmux
         git

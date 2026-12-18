@@ -10,9 +10,12 @@
       allowedTCPPorts = [ 8080 ];
     };
 
-    environment.systemPackages = [
-      pkgs.wine
+    environment.systemPackages = with pkgs; [
+      wine
+      cargo
     ];
+
+    hardware.nvidia.modesetting.enable = true;
 
     services.openssh = {
       enable = true;
