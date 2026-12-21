@@ -33,5 +33,9 @@
         STOP_CHARGE_THRESH_BAT0 = 80;
       };
     };
+
+    services.tlp.pd = {
+      enable = true;
+    };
   };
 }
