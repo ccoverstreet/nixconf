@@ -21,6 +21,45 @@
         "type": "github"
       }
     },
+    "dioptas": {
+      "inputs": {
+        "dioptas-src": "dioptas-src",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797908769,
+        "narHash": "sha256-OkeG/mHt8Dc8EgusMwMLkNnVOKzxlYY7MJ5nY0a67mQ=",
+        "owner": "ccoverstreet",
+        "repo": "Dioptas-Nix",
+        "rev": "98aff3ab4a3b2019c0970b22084073814ca86212",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ccoverstreet",
+        "ref": "0.15.0",
+        "repo": "Dioptas-Nix",
+        "type": "github"
+      }
+    },
+    "dioptas-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796908316,
+        "narHash": "sha256-r2Z3gjVvnOlFpPwd5F6Zpv0csEkQu3W7yAF1dvn6GY8=",
+        "owner": "Dioptas",
+        "repo": "Dioptas",
+        "rev": "41db0d0ed876a80f0c4d387c0682a659c64d52f4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Dioptas",
+        "ref": "0.15.0",
+        "repo": "Dioptas",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib"
@@ -264,6 +303,7 @@
     "root": {
       "inputs": {
         "copyparty": "copyparty",
+        "dioptas": "dioptas",
         "flake-parts": "flake-parts",
         "import-tree": "import-tree",
         "kanshicommit": "kanshicommit",

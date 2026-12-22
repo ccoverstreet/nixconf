@@ -10,6 +10,14 @@
 :noremap <C-h> :tabprevious<cr>
 :noremap \b cw\begin{<C-R>"}<CR>\end{<C-R>"}
 
+if has('nvim-0.13')
+  " disable the new directory browser and load netrw
+  let g:loaded_nvim_dir_plugin = 1
+  packadd netrw
+endif
+
+"autocmd VimEnter * if argc() == 1 && isdirectory(argv()[0]) | enew | execute 'Sexplore' fnameescape(argv()[0]) | endif
+
 
 
 :set clipboard+=unnamedplus
