@@ -7,9 +7,11 @@
   flake.nixosConfigurations.neoasus = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
     modules = with self.nixosModules; [
+      core
+      nix
+
       neoasusConfiguration
 
-      core
       git
       fish
       tmux

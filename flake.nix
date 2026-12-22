@@ -28,11 +28,15 @@
     gsasII.url = "github:ccoverstreet/GSAS-II-Nix";
     gsasII.inputs.nixpkgs.follows = "nixpkgs";
 
+    vesta.url = "github:ccoverstreet/VESTA-Nix";
+    vesta.inputs.nixpkgs.follows = "nixpkgs";
+
     rcis.url = "github:ccoverstreet/RCIS";
     rcis.inputs.nixpkgs.follows = "nixpkgs";
 
     shannon-radii.url = "github:ccoverstreet/Shannon-Ionic-Radii-Compiled";
     shannon-radii.inputs.nixpkgs.follows = "nixpkgs";
+
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);

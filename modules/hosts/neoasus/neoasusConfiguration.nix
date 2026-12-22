@@ -4,7 +4,11 @@
       hostName = "neoasus";
     };
 
-    imports = [ ./_hardware-configuration.nix ];
+
+    imports = [ 
+      ./_hardware-configuration.nix
+      { nixpkgs.config.allowUnfree = true; }
+    ];
 
     networking.firewall = {
       allowedTCPPorts = [ 8080 ];

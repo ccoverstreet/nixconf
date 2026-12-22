@@ -7,6 +7,7 @@
   flake.nixosModules.research = moduleWithSystem (
     {
       inputs',
+      pkgs,
       ...
     }:
     { config, ... }: {
@@ -15,6 +16,7 @@
           inputs'.dioptas.packages.default
           inputs'.pdfgui.packages.default
           inputs'.gsasII.packages.default
+          inputs'.vesta.packages.default
           inputs'.rcis.packages.default
           inputs'.shannon-radii.packages.default
         ];
