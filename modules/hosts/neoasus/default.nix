@@ -24,6 +24,7 @@
       onlyoffice
       media
       copyparty
+      research
     ];
   };
 }
