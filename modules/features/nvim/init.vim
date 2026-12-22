@@ -51,6 +51,9 @@ let g:indent_blankline_char = '|'
 :noremap <C-f> :Files<cr>
 :noremap <C-b> :Buffers<cr>
 
+let g:fzf_vim = get(g:, 'fzf_vim', {})
+let g:fzf_vim.buffers_options = ['--bind', 'alt-x:trigger(ctrl-alt-x)']
+
 
 "set termguicolors
 colorscheme kanagawa

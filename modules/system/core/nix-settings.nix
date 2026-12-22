@@ -7,7 +7,7 @@
     };
   };
 
-  flake.nixosModules.nix = { ... }: {
+  flake.nixosModules.nix = { pkgs, ... }: {
     nix = {
       gc = {
         automatic = true;
@@ -19,6 +19,11 @@
         ];
       };
     };
+
+    environment.systemPackages = [
+      pkgs.nixfmt
+    ];
+
     nixpkgs = {
       config = {
         allowUnfree = true;
