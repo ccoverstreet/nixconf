@@ -1,6 +1,8 @@
 ":command Dg2 diffget 1
 ":command Dg2 diffget 2
 
+let mapleader = " "
+
 :set relativenumber
 
 :noremap <C-k> :bnext<cr>
@@ -49,7 +51,14 @@ Plug 'slint-ui/vim-slint'
 Plug 'leafoftree/vim-svelte-plugin'
 Plug 'junegunn/fzf'
 Plug 'junegunn/fzf.vim'
+Plug 'nvim-lua/plenary.nvim'
+Plug 'nvim-telescope/telescope.nvim', { 'tag': '*' }
 call plug#end()
+
+nnoremap <leader>ff <cmd>Telescope find_files<cr>
+nnoremap <leader>fg <cmd>Telescope live_grep<cr>
+nnoremap <leader>fb <cmd>Telescope buffers<cr>
+nnoremap <leader>fh <cmd>Telescope help_tags<cr>
 
 let g:vim_svelte_plugin_load_full_syntax = 1
 
