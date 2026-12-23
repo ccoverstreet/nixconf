@@ -16,7 +16,6 @@
 
     environment.systemPackages = with pkgs; [
       wine
-      cargo
     ];
 
     hardware.nvidia.modesetting.enable = true;

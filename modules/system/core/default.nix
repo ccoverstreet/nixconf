@@ -33,6 +33,7 @@
 
       environment.systemPackages = with pkgs; [
         gcc
+        cargo
         pkg-config
         dbus
         neovim
