@@ -10,6 +10,9 @@
       { nixpkgs.config.allowUnfree = true; }
     ];
 
+
+    networking.networkmanager.enable = true;
+
     networking.firewall = {
       allowedTCPPorts = [ 8080 ];
     };

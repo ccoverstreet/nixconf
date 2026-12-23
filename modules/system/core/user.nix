@@ -18,6 +18,7 @@
           extraGroups = [
             "root"
             "wheel"
+            "networkmanager"
           ];
         };
       };
