@@ -11,6 +11,7 @@
       nix
 
       neoasusConfiguration
+      fcitx5
 
       git
       fish

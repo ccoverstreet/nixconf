@@ -14,6 +14,11 @@ exec_always {
 	kanshi
 }
 
+exec_always {
+	kill fcitx5
+	fcitx5 &
+}
+
 set $mod mod4
 
 set $up k
