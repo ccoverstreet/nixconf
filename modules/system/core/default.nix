@@ -35,6 +35,7 @@
         gcc
         cargo
         pkg-config
+        gnumake
         dbus
         neovim
         tmux
