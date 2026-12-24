@@ -19,6 +19,8 @@
           inputs'.vesta.packages.default
           inputs'.rcis.packages.default
           inputs'.shannon-radii.packages.default
+          inputs'.ccosrimutil.packages.default
+          inputs'.pyrmcmon.packages.default
         ];
       };
     }

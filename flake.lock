@@ -1,5 +1,25 @@
 {
   "nodes": {
+    "ccosrimutil": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798149720,
+        "narHash": "sha256-Dn8ETlQNi+1FrgWfwbfJy/KHtGYH3P/c/d4uyquFGO0=",
+        "owner": "ccoverstreet",
+        "repo": "CCOSRIMUtil",
+        "rev": "74a312e252adb9a9e840fc201bc69967076c3c05",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ccoverstreet",
+        "repo": "CCOSRIMUtil",
+        "type": "github"
+      }
+    },
     "copyparty": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -369,6 +389,26 @@
         "type": "github"
       }
     },
+    "pyrmcmon": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798152264,
+        "narHash": "sha256-lvll5HtT8a6LBX0K/eNPy1+s4GYdQp+/E/v2HoWSxS8=",
+        "owner": "ccoverstreet",
+        "repo": "PyRMCMon",
+        "rev": "22b8832cc0c373e0db7dbbd9b2bd1a14059ff722",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ccoverstreet",
+        "repo": "PyRMCMon",
+        "type": "github"
+      }
+    },
     "rcis": {
       "inputs": {
         "flake-utils": "flake-utils_3",
@@ -413,6 +453,7 @@
     },
     "root": {
       "inputs": {
+        "ccosrimutil": "ccosrimutil",
         "copyparty": "copyparty",
         "dioptas": "dioptas",
         "flake-parts": "flake-parts",
@@ -421,6 +462,7 @@
         "kanshicommit": "kanshicommit",
         "nixpkgs": "nixpkgs",
         "pdfgui": "pdfgui",
+        "pyrmcmon": "pyrmcmon",
         "rcis": "rcis",
         "rofitabs": "rofitabs",
         "shannon-radii": "shannon-radii",

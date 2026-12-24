@@ -37,6 +37,11 @@
     shannon-radii.url = "github:ccoverstreet/Shannon-Ionic-Radii-Compiled";
     shannon-radii.inputs.nixpkgs.follows = "nixpkgs";
 
+    ccosrimutil.url = "github:ccoverstreet/CCOSRIMUtil";
+    ccosrimutil.inputs.nixpkgs.follows = "nixpkgs";
+
+    pyrmcmon.url = "github:ccoverstreet/PyRMCMon";
+    pyrmcmon.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);
