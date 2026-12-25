@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798149720,
-        "narHash": "sha256-Dn8ETlQNi+1FrgWfwbfJy/KHtGYH3P/c/d4uyquFGO0=",
+        "lastModified": 1798166660,
+        "narHash": "sha256-iZQFSb3xWfy0CoLRi1EQb7OJBr9gf5WnvNSIbm/GDwQ=",
         "owner": "ccoverstreet",
         "repo": "CCOSRIMUtil",
-        "rev": "74a312e252adb9a9e840fc201bc69967076c3c05",
+        "rev": "9db513edfe3a2397312bc2ee5e1f430e35243a9a",
         "type": "github"
       },
       "original": {
@@ -354,11 +354,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796739320,
-        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
+        "lastModified": 1797493581,
+        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
         "type": "github"
       },
       "original": {
@@ -430,6 +430,26 @@
         "type": "github"
       }
     },
+    "rmcprofile": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798170496,
+        "narHash": "sha256-RqiAttCLap6X9bHd3os5mJvpxzr3/4jrYQbrXBi3AU8=",
+        "owner": "ccoverstreet",
+        "repo": "RMCProfile-Nix",
+        "rev": "d780935cffc57029b531462cdce6f4516192fd8e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ccoverstreet",
+        "repo": "RMCProfile-Nix",
+        "type": "github"
+      }
+    },
     "rofitabs": {
       "inputs": {
         "flake-utils": "flake-utils_4",
@@ -464,6 +484,7 @@
         "pdfgui": "pdfgui",
         "pyrmcmon": "pyrmcmon",
         "rcis": "rcis",
+        "rmcprofile": "rmcprofile",
         "rofitabs": "rofitabs",
         "shannon-radii": "shannon-radii",
         "tmuxselector": "tmuxselector",
@@ -599,11 +620,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797338853,
-        "narHash": "sha256-jWY3qgeVmPD37M263jTyQ5uQy+YU4+sWy8lB3MHtqfI=",
+        "lastModified": 1798166264,
+        "narHash": "sha256-bdUSluiFW641w+kz+KPA7kbCQJuRvoRh4zcdx2WLr+4=",
         "owner": "BirdeeHub",
         "repo": "nix-wrapper-modules",
-        "rev": "fc3e6579bb446e6bbdc8f0f11aea149e350fe8f6",
+        "rev": "7689a824420d36f24e1c1c444951486f3cbd14ef",
         "type": "github"
       },
       "original": {

@@ -19,6 +19,9 @@
     copyparty.url = "github:9001/copyparty";
     copyparty.inputs.nixpkgs.follows = "nixpkgs";
 
+
+    # Research Software 
+
     dioptas.url = "github:ccoverstreet/Dioptas-Nix/0.15.0";
     dioptas.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -42,6 +45,9 @@
 
     pyrmcmon.url = "github:ccoverstreet/PyRMCMon";
     pyrmcmon.inputs.nixpkgs.follows = "nixpkgs";
+
+    rmcprofile.url = "github:ccoverstreet/RMCProfile-Nix";
+    rmcprofile.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);

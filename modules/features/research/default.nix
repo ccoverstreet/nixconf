@@ -21,6 +21,7 @@
           inputs'.shannon-radii.packages.default
           inputs'.ccosrimutil.packages.default
           inputs'.pyrmcmon.packages.default
+          inputs'.rmcprofile.packages.default
         ];
       };
     }

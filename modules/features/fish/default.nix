@@ -24,6 +24,7 @@
 
         shellAliases = {
           lg = "lazygit";
+          weather = "curl wttr.in?m";
         };
 
         shellFunctions = {
