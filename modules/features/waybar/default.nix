@@ -16,7 +16,12 @@
           enable = true;
         };
 
+        environment.systemPackages = [
+          pkgs.wttrbar
+        ];
+
         environment.etc."xdg/waybar/config.jsonc".source = ./config.jsonc;
+        environment.etc."xdg/waybar/style.css".source = ./style.css;
       };
     }
   );

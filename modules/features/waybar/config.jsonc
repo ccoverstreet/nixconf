@@ -10,9 +10,9 @@
     ],
     "modules-right": [
         "idle_inhibitor",
+        "custom/weather",
         "pulseaudio",
         "network",
-        "power-profiles-daemon",
         "cpu",
         "memory",
         "temperature",
@@ -20,6 +20,7 @@
         "keyboard-state",
         "battery",
         "battery#bat2",
+        "power-profiles-daemon",
         "clock",
         "tray"
     ],
@@ -164,5 +165,12 @@
             "default": "🎜"
         },
         "escape": true,
-    }
+    },
+	"custom/weather": {
+		"format": "{}°",
+		"tooltip": true,
+		"interval": 54000,
+		"exec": "wttrbar",
+		"return-type": "json"
+	}
 }
