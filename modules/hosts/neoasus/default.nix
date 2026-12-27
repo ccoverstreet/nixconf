@@ -28,6 +28,7 @@
       media
       copyparty
       research
+      thunderbird
     ];
   };
 }
