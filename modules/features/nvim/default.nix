@@ -22,6 +22,10 @@
           			'';
       };
 
-      environment.systemPackages = [ pkgs.git pkgs.ripgrep ];
+      environment.systemPackages = [
+        pkgs.git
+        pkgs.ripgrep
+        pkgs.nixfmt
+      ];
     };
 }

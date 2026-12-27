@@ -22,6 +22,7 @@
 
     environment.systemPackages = [
       pkgs.nixfmt
+      pkgs.nix-update
     ];
 
     nixpkgs = {

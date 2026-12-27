@@ -88,6 +88,11 @@ set fillchars=|
 let g:AutoPairsShortcutToggle = ''
 
 
+" nix fmt autocmd
+autocmd BufWritePost *.nix call RunNixfmt()
+function RunNixfmt()
+	!nixfmt %
+endfunction
 
 
 " Note taking (Mkd) related code
