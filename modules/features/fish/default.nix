@@ -44,5 +44,9 @@
           };
         };
       };
+
+      programs.fzf = {
+        keybindings = true;
+      };
     };
 }

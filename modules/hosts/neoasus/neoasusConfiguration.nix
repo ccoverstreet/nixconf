@@ -28,6 +28,7 @@
       openFirewall = true;
       ports = [ 41269 ];
       settings = {
+        PasswordAuthentication = false;
         PermitRootLogin = "no";
         X11Forwarding = true;
       };
