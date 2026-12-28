@@ -16,11 +16,7 @@
     kanshicommit.url = "github:ccoverstreet/kanshi-commit";
     kanshicommit.inputs.nixpkgs.follows = "nixpkgs";
 
-    copyparty.url = "github:9001/copyparty";
-    copyparty.inputs.nixpkgs.follows = "nixpkgs";
-
-
-    # Research Software 
+    # Research Software
 
     dioptas.url = "github:ccoverstreet/Dioptas-Nix/0.15.0";
     dioptas.inputs.nixpkgs.follows = "nixpkgs";

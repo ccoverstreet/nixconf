@@ -15,11 +15,17 @@
     {
       config = {
         environment.systemPackages = [
-          inputs'.copyparty.packages.default
+          pkgs.copyparty
         ];
 
         networking.firewall = {
-          allowedTCPPorts = [ 80 443 3921 3922 3923 ];
+          allowedTCPPorts = [
+            80
+            443
+            3921
+            3922
+            3923
+          ];
         };
       };
     }
