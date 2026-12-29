@@ -15,6 +15,8 @@
       config = {
         programs.firefox = {
           enable = true;
+          package = pkgs.firefox-esr;
+
           preferences = {
             "sidebar.revamp" = true;
             "sidebar.verticalTabs" = true;
