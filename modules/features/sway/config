@@ -190,7 +190,7 @@ bindsym $mod+Control+$left focus output left
 bindsym $mod+Control+$up focus output up
 bindsym $mod+Control+$down focus output down
 
-bindsym $mod+d exec "dolphin"
+bindsym $mod+d exec "nautilus --new-window"
 bindsym $mod+n exec "makoctl dismiss"
 bindsym $mod+Shift+n exec "makoctl dismiss -a"
 bindsym $mod+m exec "makoctl mode -a do-not-disturb"
