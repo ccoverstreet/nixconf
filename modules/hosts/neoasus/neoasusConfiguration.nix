@@ -4,12 +4,10 @@
       hostName = "neoasus";
     };
 
-
-    imports = [ 
+    imports = [
       ./_hardware-configuration.nix
       { nixpkgs.config.allowUnfree = true; }
     ];
-
 
     networking.networkmanager.enable = true;
 
@@ -20,6 +18,11 @@
     environment.systemPackages = with pkgs; [
       wine
     ];
+
+    hardware.graphics = {
+      enable = true;
+      extraPackages = [ pkgs.intel-media-driver ];
+    };
 
     hardware.nvidia.modesetting.enable = true;
 

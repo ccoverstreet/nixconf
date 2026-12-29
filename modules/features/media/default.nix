@@ -9,9 +9,11 @@
       pkgs,
       lib,
       ...
-    }: {
+    }:
+    {
       environment.systemPackages = with pkgs; [
         kdePackages.gwenview
+        vlc
         mpv
       ];
     };
