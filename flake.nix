@@ -16,6 +16,9 @@
     kanshicommit.url = "github:ccoverstreet/kanshi-commit";
     kanshicommit.inputs.nixpkgs.follows = "nixpkgs";
 
+    jarmuz-utils.url = "github:ccoverstreet/jarmuz-utils";
+    jarmuz-utils.inputs.nixpkgs.follows = "nixpkgs";
+
     # Research Software
 
     dioptas.url = "github:ccoverstreet/Dioptas-Nix/0.15.0";

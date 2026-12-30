@@ -211,7 +211,7 @@ exec swayidle -w \
 exec swayidle -w before-sleep 'swaylock -f -c 0c3b38'
 
 #bindsym --release Print exec "~/coding/utilities/sway-screenshot/sway-screenshot -o ~/Pictures/Screenshots -m region"
-#bindsym --release Print exec "~/jbin/sway-screenshot -o ~/Pictures/Screenshots -m region"
+bindsym --release Print exec "sway-screenshot -o ~/Pictures/Screenshots -m region"
 
 # Include configs from 3 locations:
 #  - /usr/share/sway/config.d

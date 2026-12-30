@@ -112,6 +112,26 @@
         "type": "github"
       }
     },
+    "jarmuz-utils": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798601918,
+        "narHash": "sha256-Q05lkLa9ZLQYTkMKsAIFSYnic2U7PpifItyOSGw4QRQ=",
+        "owner": "ccoverstreet",
+        "repo": "jarmuz-utils",
+        "rev": "311f5d96a77c28842f0f2e15c4d857ad65847ed2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ccoverstreet",
+        "repo": "jarmuz-utils",
+        "type": "github"
+      }
+    },
     "kanshicommit": {
       "inputs": {
         "nixpkgs": [
@@ -300,6 +320,7 @@
         "flake-parts": "flake-parts",
         "gsasII": "gsasII",
         "import-tree": "import-tree",
+        "jarmuz-utils": "jarmuz-utils",
         "kanshicommit": "kanshicommit",
         "nixpkgs": "nixpkgs",
         "pdfgui": "pdfgui",

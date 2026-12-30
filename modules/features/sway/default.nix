@@ -47,6 +47,7 @@
           kdePackages.dolphin
           kanshi
           inputs'.kanshicommit.packages.default
+          inputs'.jarmuz-utils.packages.sway-screenshot
         ];
       };
 
