@@ -21,32 +21,35 @@
 
     # Research Software
 
-    dioptas.url = "github:ccoverstreet/Dioptas-Nix/0.15.0";
-    dioptas.inputs.nixpkgs.follows = "nixpkgs";
-
-    pdfgui.url = "github:ccoverstreet/PDFgui-Nix/v3.1.0";
-    pdfgui.inputs.nixpkgs.follows = "nixpkgs";
-
-    gsasII.url = "github:ccoverstreet/GSAS-II-Nix";
-    gsasII.inputs.nixpkgs.follows = "nixpkgs";
-
-    vesta.url = "github:ccoverstreet/VESTA-Nix";
-    vesta.inputs.nixpkgs.follows = "nixpkgs";
-
-    rcis.url = "github:ccoverstreet/RCIS";
-    rcis.inputs.nixpkgs.follows = "nixpkgs";
-
-    shannon-radii.url = "github:ccoverstreet/Shannon-Ionic-Radii-Compiled";
-    shannon-radii.inputs.nixpkgs.follows = "nixpkgs";
+    amorph.url = "git+https://github.com/ccoverstreet/AMORPH?submodules=1";
+    amorph.inputs.nixpkgs.follows = "nixpkgs";
 
     ccosrimutil.url = "github:ccoverstreet/CCOSRIMUtil";
     ccosrimutil.inputs.nixpkgs.follows = "nixpkgs";
 
+    dioptas.url = "github:ccoverstreet/Dioptas-Nix/0.15.0";
+    dioptas.inputs.nixpkgs.follows = "nixpkgs";
+
+    gsasII.url = "github:ccoverstreet/GSAS-II-Nix";
+    gsasII.inputs.nixpkgs.follows = "nixpkgs";
+
+    pdfgui.url = "github:ccoverstreet/PDFgui-Nix/v3.1.0";
+    pdfgui.inputs.nixpkgs.follows = "nixpkgs";
+
     pyrmcmon.url = "github:ccoverstreet/PyRMCMon";
     pyrmcmon.inputs.nixpkgs.follows = "nixpkgs";
 
+    rcis.url = "github:ccoverstreet/RCIS";
+    rcis.inputs.nixpkgs.follows = "nixpkgs";
+
     rmcprofile.url = "github:ccoverstreet/RMCProfile-Nix";
     rmcprofile.inputs.nixpkgs.follows = "nixpkgs";
+
+    shannon-radii.url = "github:ccoverstreet/Shannon-Ionic-Radii-Compiled";
+    shannon-radii.inputs.nixpkgs.follows = "nixpkgs";
+
+    vesta.url = "github:ccoverstreet/VESTA-Nix";
+    vesta.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);
