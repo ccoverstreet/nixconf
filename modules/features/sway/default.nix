@@ -90,15 +90,15 @@
         enable = true;
         wlr = {
           enable = true;
-          #settings.screencast = {
-          #  chooser_type = "simple";
-          #  chooser_cmd = "${pkgs.slurp}/bin/slurp -f 'Monitor: %o'-or";
-          #};
-
           settings.screencast = {
-            chooser_type = "none";
-            output_name = "eDP-1";
+            chooser_type = "simple";
+            chooser_cmd = "${pkgs.slurp}/bin/slurp -f 'Monitor: %o' -or";
           };
+
+          #settings.screencast = {
+          #  chooser_type = "none";
+          #  output_name = "eDP-1";
+          #};
         };
 
         extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
