@@ -36,6 +36,7 @@
         #package = self'.packages.sway;
         extraPackages = with pkgs; [
           rofi
+          slurp
           foot
           killall
           waybar
@@ -76,6 +77,37 @@
       services.displayManager.sddm = {
         enable = true;
         wayland.enable = true;
+      };
+
+      security.rtkit.enable = true;
+      services.pipewire = {
+        enable = true;
+        alsa.enable = true;
+        pulse.enable = true;
+      };
+
+      xdg.portal = {
+        enable = true;
+        wlr = {
+          enable = true;
+          #settings.screencast = {
+          #  chooser_type = "simple";
+          #  chooser_cmd = "${pkgs.slurp}/bin/slurp -f 'Monitor: %o'-or";
+          #};
+
+          settings.screencast = {
+            chooser_type = "none";
+            output_name = "eDP-1";
+          };
+        };
+
+        extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+      };
+
+      xdg.portal.config.sway = {
+        default = [ "gtk" ];
+        "org.freedesktop.impl.portal.ScreenCast" = [ "wlr" ];
+        "org.freedesktop.impl.portal.Screenshot" = [ "wlr" ];
       };
     }
 
