@@ -22,6 +22,7 @@
       sway
       waybar
       rofitabs
+      jarmuz-utils
 
       firefox
       onlyoffice
